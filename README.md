@@ -238,3 +238,7 @@ concept, keeping the portable, source-agnostic architecture intact while
 updating the retrieval mechanics and closing the access-control gap.*
 
 — MDM 🐰🐭🐝♾️🍀❤️🌀🔁
+
+## License
+
+Original project material is available under the [MIT License](LICENSE). Third-party material retains its own notices. See [license scope and retained grants](LICENSE_SCOPE.md).
